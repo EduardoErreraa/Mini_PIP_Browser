@@ -1,0 +1,48 @@
+
+# === Python padrão ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.pyw
+*.pyproj
+*.sln
+
+# === Ambientes virtuais ===
+venv/
+env/
+.venv/
+ENV/
+
+# === Configurações locais ===
+*.log
+*.ini
+*.cfg
+*.json
+
+# === Arquivos temporários do sistema ===
+.DS_Store
+Thumbs.db
+
+# === PyInstaller ===
+# Arquivos e pastas gerados pelo PyInstaller
+build/
+dist/
+*.spec
+
+# === IDEs e editores ===
+.vscode/
+.idea/
+*.iml
+
+# === Arquivos executáveis ===
+*.exe
+*.dll
+*.so
+*.dylib
+
+# === Outros ===
+*.bak
+*.tmp
+*.swp
